@@ -1,0 +1,50 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 128 128"
+     width="128" height="128"
+     fill="none">
+
+  <defs>
+    <linearGradient id="shield" x1="20" y1="12"
+                    x2="108" y2="114"
+                    gradientUnits="userSpaceOnUse">
+      <stop stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#6366F1"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Compliance shield -->
+  <path d="M64 12L104 29V58
+           C104 83 88 102 64 114
+           C40 102 24 83 24 58V29L64 12Z"
+        stroke="url(#shield)"
+        stroke-width="5"
+        stroke-linejoin="round"/>
+
+  <!-- AI network connections -->
+  <g stroke="#67E8F9" stroke-width="2"
+     stroke-linecap="round" opacity=".7">
+    <path d="M39 38L48 47"/>
+    <path d="M89 38L80 47"/>
+    <path d="M39 94L48 85"/>
+    <path d="M89 94L80 85"/>
+  </g>
+
+  <!-- Neural nodes -->
+  <g fill="#22D3EE">
+    <circle cx="39" cy="38" r="4"/>
+    <circle cx="39" cy="94" r="3"/>
+  </g>
+  <g fill="#818CF8">
+    <circle cx="89" cy="38" r="4"/>
+    <circle cx="89" cy="94" r="3"/>
+  </g>
+
+  <!-- Verified compliance mark -->
+  <path d="M48 76L59 87L82 62"
+        stroke="#67E8F9"
+        stroke-width="6"
+        stroke-linecap="round"
+        stroke-linejoin="round"/>
+
+</svg>

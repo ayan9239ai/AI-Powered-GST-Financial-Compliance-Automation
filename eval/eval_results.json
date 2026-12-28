@@ -1,0 +1,15 @@
+{
+  "total_invoices_evaluated": 30,
+  "native_pdf_routed": 25,
+  "gemini_vision_routed": 5,
+  "llm_call_avoidance_pct": 83.33,
+  "field_extraction_accuracy_pct": 100.0,
+  "avg_latency_ms": 797.27,
+  "gstin_checksum_errors_caught": 1,
+  "reconciliation_exact_status_accuracy_pct": 100.0,
+  "discrepancy_precision": 1.0,
+  "discrepancy_recall": 1.0,
+  "discrepancy_f1": 1.0,
+  "extraction_failures": [],
+  "reconciliation_failures": []
+}

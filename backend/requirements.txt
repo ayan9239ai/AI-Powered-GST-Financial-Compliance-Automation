@@ -1,0 +1,12 @@
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+pydantic==2.10.4
+python-multipart==0.0.20
+python-dotenv==1.0.1
+google-genai>=1.0.0
+pymupdf==1.25.1
+rapidfuzz==3.11.0
+pandas==2.2.3
+openpyxl==3.1.5
+fpdf2==2.8.2
+pillow==11.0.0
